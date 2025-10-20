@@ -1,0 +1,26 @@
+{
+  "name": "fittrak",
+  "version": "1.0.0",
+  "description": "Full-stack fitness tracking application",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "fitness",
+    "tracking",
+    "gym",
+    "booking"
+  ],
+  "author": "FitTrak Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "concurrently": "^8.2.2",
+    "vite": "^7.1.10"
+  }
+}
